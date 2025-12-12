@@ -1,6 +1,6 @@
 {
   "name": "jsv-fast",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "High-performance JSON Schema Validator - optimized drop-in replacement for AJV with 2x speed and memory gains",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
